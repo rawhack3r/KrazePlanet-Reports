@@ -63,7 +63,8 @@ The application accepts the externally supplied URL and redirects the victim to 
 
 ## 5. Screenshots / Evidence
 
-<img width="1917" height="107" alt="Screenshot 2026-11-29 142744" src="https://github.com/user-attachments/assets/ed8b1fb8-aa08-4d06-9509-98f0dd6ae831" />
+<img width="1917" height="271" alt="Screenshot 2026-11-29 143155" src="https://github.com/user-attachments/assets/2edf2bed-3130-4d85-ad10-4a579d8f94da" />
+
 
 
 
