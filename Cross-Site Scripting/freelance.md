@@ -1,4 +1,4 @@
-# Blind XSS Leading to Potential Administrator Account Takeover
+## Blind XSS Leading to Potential Administrator Account Takeover
 
 **Vulnerability Type:** Blind XSS
 **Severity:** Critical  
