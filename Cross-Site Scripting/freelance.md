@@ -2,7 +2,7 @@
 
 **Vulnerability Type:** Blind XSS
 **Severity:** Critical  
-**Affected Asset:** `https://freelance.pwnedbox.site/`  
+**Affected Asset:** `https://freelance.pwnedbox.site`  
 **Affected Functionality:** `admin/inquiry.php?id=2`  
 
 ## 1. Vulnerability Description
