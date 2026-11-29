@@ -1,8 +1,8 @@
 ## Blind XSS Leading to Potential Administrator Account Takeover
 
 **Severity:** Critical  
-**Affected Asset:** `https://partnerhub.pwnedbox.site`  
-**Affected Functionality:** `/admin/view.php?id=2`  
+**Affected Asset:** `https://partnerhub.pwnedbox.site/`  
+**Affected Functionality:** `admin/view.php?id=2`  
 
 ## 1. Vulnerability Description
 
