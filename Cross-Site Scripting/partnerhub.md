@@ -1,8 +1,8 @@
 ## Blind XSS Leading to Potential Administrator Account Takeover
 
 **Severity:** Critical  
-**Affected Asset:** `https://trustdesk.pwnedbox.site/`  
-**Affected Functionality:** `admin/view.php?id=2`  
+**Affected Asset:** `https://partnerhub.pwnedbox.site`  
+**Affected Functionality:** `/admin/view.php?id=2`  
 
 ## 1. Vulnerability Description
 
@@ -17,7 +17,7 @@ This creates an opportunity to target privileged users through their normal work
 1. Navigate to the affected application:
 
 ```text
-https://trustdesk.pwnedbox.site/admin/view.php?id=2
+https://partnerhub.pwnedbox.site/admin/view.php?id=2
 ```
 
 2. Locate the functionality that accepts user-controlled input.
