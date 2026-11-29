@@ -1,6 +1,5 @@
 ## Blind XSS Leading to Potential Administrator Account Takeover
 
-**Vulnerability Type:** Blind XSS
 **Severity:** Critical  
 **Affected Asset:** `https://freelance.pwnedbox.site`  
 **Affected Functionality:** `admin/inquiry.php?id=2`  
