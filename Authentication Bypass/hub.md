@@ -1,7 +1,7 @@
 # Authentication Bypass in Login Function Leading to Administrative Account Takeover
 
 **Severity:** Critical  
-**Affected URL:** https://hub.pwnedbox.site/
+**Affected URL:** https://hub.pwnedbox.site/ 
 **Affected Functionality:** Login / Authentication  
 **Affected Endpoint:** `POST /index.php`
 
