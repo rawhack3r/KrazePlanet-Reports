@@ -1,7 +1,7 @@
 # Authentication Bypass in Login Function Leading to Administrative Account Takeover
 
 **Severity:** Critical  
-**Affected URL:** https://hub.pwnedbox.site/  
+**Affected URL:** https://hub.pwnedbox.site/
 **Affected Functionality:** Login / Authentication  
 **Affected Endpoint:** `POST /index.php`
 
@@ -36,7 +36,9 @@ This demonstrates a potential weakness in the application's authentication flow 
 
 1. Navigate to the application:
 
-   `https://hub.pwnedbox.site/`
+```http
+https://hub.pwnedbox.site/
+```
 
 2. Open the browser's developer tools or an intercepting proxy such as Burp Suite.
 
