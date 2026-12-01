@@ -62,7 +62,6 @@ This confirms that the domain restriction can be bypassed using Unicode characte
 
 ### Screenshot Evidence
 
-<img width="1917" height="1065" alt="Screenshot 2026-12-01 145503" src="https://github.com/user-attachments/assets/8d58f469-c602-437b-b6e8-64ac8258c94a" />
 <img width="1917" height="987" alt="Screenshot 2026-12-01 145346" src="https://github.com/user-attachments/assets/9b924143-9566-4153-a4f9-4e838fda6d88" />
 <img width="1917" height="1057" alt="Screenshot 2026-12-01 145131" src="https://github.com/user-attachments/assets/9dda974d-ae2f-430e-94f0-f3b4c99c3188" />
 
