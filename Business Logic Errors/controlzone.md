@@ -1,4 +1,4 @@
-# Negative Quantity Manipulation Allows Purchase of ₹36,484 Worth of Products for ₹40
+## Negative Quantity Manipulation Allows Purchase of ₹36,484 Worth of Products for ₹40
 
 **Severity:** Critical
 
