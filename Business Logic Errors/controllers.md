@@ -4,7 +4,7 @@
 
 ## Description
 
-**Affected URL:** https://controllers.pwnedbox.site/
+**Affected URL:** https://controllers.pwnedbox.site/subdomains/controllers/
 
 **Affected Endpoint:** `POST /subdomains/controllers/cart/apply-coupon`
 
