@@ -127,6 +127,10 @@ Content-Type: application/json
 
 **Screenshot **
 
+<img width="1917" height="1078" alt="Screenshot 2026-12-01 113820" src="https://github.com/user-attachments/assets/6539b9ac-2338-4e38-971a-9fe16e6b7cbf" />
+<img width="1906" height="975" alt="Screenshot 2026-12-01 113406" src="https://github.com/user-attachments/assets/cdfa3d30-0f9d-4c8f-8aa3-0d50e4fe7a5c" />
+<img width="1917" height="978" alt="Screenshot 2026-12-01 113315" src="https://github.com/user-attachments/assets/8e081571-279b-4c2f-822f-de07da34e946" />
+
 
 **Video Proof of Concept:**
 
