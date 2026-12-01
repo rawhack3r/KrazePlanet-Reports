@@ -118,7 +118,7 @@ After modifying the response, the application accepted the verification process,
 
 ### Video PoC
 
-```http
+```html
 https://drive.google.com/file/d/1uvgozeu6Wm3P9Oj29gXbh5MwUlWsZQKv/view?usp=sharing
 ```
 
