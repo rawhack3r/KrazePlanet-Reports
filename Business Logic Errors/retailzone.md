@@ -15,7 +15,7 @@ This allows users to manipulate product prices and purchase products for signifi
 
 ## Steps to Reproduce
 
-1. Visit https://retailzone.pwnedbox.site/.
+1. Visit https://retailzone.pwnedbox.site/
 2. Navigate to a product listing and select a product priced at ₹2,999.
 3. Open the product page and select the required size.
 4. Click **Add to Cart**.
