@@ -2,7 +2,7 @@
 
 **Severity:** Critical  
 **Affected Asset:** `https://disputedesk.pwnedbox.site/`  
-**Affected Functionality:** `/admin/feedback.php?id=11`  
+**Affected Functionality:** `admin/index.php`  
 
 ## 1. Vulnerability Description
 
@@ -17,7 +17,7 @@ This creates an opportunity to target privileged users through their normal work
 1. Navigate to the affected application:
 
 ```text
-https://disputedesk.pwnedbox.site/admin/feedback.php?id=11
+https://disputedesk.pwnedbox.site/admin/index.php
 ```
 
 2. Locate the functionality that accepts user-controlled input.
