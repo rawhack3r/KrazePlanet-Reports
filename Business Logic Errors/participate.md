@@ -15,7 +15,8 @@ This allows users without 2FA enabled to access reports protected by a program-l
 
 ## Steps to Reproduce
 
-**Affected URL:** https://participate.pwnedbox.site/
+- Open https://participate.pwnedbox.site/ and sign in 
+
 1. Create two accounts:
    - **Account A:** 2FA enabled.
    - **Account B:** 2FA disabled.
