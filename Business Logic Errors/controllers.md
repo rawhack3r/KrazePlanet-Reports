@@ -18,7 +18,7 @@ This indicates that the coupon validation and discount calculation are not prope
 
 ## Steps to Reproduce
 
-1. Navigate to https://controllers.pwnedbox.site/subdomains/controllers/cart.
+1. Navigate to https://controllers.pwnedbox.site
 2. Add products to the cart.
 3. Apply a valid discount coupon (for example, `WELCOME20`).
 4. Intercept the coupon application request using Burp Suite.
