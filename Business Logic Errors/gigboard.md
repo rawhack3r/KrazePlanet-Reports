@@ -13,7 +13,7 @@ The application accepted the modified request and granted the extended trial, al
 
 ## Steps to Reproduce
 
-1. Visit https://gigboard.pwnedbox.site/ and log in using a valid account.
+1. Visit https://gigboard.pwnedbox.site/
 2. Navigate to the upgrade page.
 3. Select the Pro plan and initiate the free trial.
 4. Intercept the `POST /upgrade/trial` request using Burp Suite.
