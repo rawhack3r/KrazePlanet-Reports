@@ -4,7 +4,7 @@
 
 ## Description
 
-**Affected URL:** https://controlzone.pwnedbox.site/cart  
+**Affected URL:** https://controlzone.pwnedbox.site/  
 **Affected Endpoint:** `POST /cart/update`
 
 The shopping cart allows users to set a product quantity to a negative value. The server does not properly validate the quantity before calculating the cart total.
