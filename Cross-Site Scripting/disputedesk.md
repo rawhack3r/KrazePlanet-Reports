@@ -1,6 +1,6 @@
 ## Blind XSS Leading to Potential Administrator Account Takeover
 
-**Affected Asset:** `https://disputedesk.pwnedbox.site`  
+**Affected Asset:** `https://disputedesk.pwnedbox.site/`  
 **Severity:** Critical  
 **Affected Functionality:** `/admin//index.php`  
 
